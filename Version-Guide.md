@@ -43,15 +43,15 @@ A new block that in the future will take armor with trims and extract the trim a
 
 # V1.4.0 BETA CURRENT
 Now, this adds a feature that requires a few items.
-# Costumes
+## Costumes
 Blocks can now have costumes (Currently only supported by stone blocks and grass blocks)
-## Test Costume
+### Test Costume
 This is currently the only costume. Use it to verify that costumes are working if you want. There is no texture, so dont worry if that breaks.
 
-## Costume Remover
+### Costume Remover
 The Costume remover removes costumes from a costumed block.
 
-### How it works
+#### How it works
 In order, this is how it roughly works.
 1. A costume item is used on a supported block
 2. The block is replaced with a coded dummy version (as to why it must be supported)

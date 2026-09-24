@@ -41,7 +41,7 @@ Now adds the
 ## Trim extractor
 A new block that in the future will take armor with trims and extract the trim and the item used for the trim to give them back to you.
 
-# V1.4.0 BETA CURRENT
+# V1.4.0 BETA
 Now, this adds a feature that requires a few items.
 ## Costumes
 Blocks can now have costumes (Currently only supported by stone blocks and grass blocks)
@@ -69,3 +69,10 @@ What happens when you remove a Costume.
 This effect is done with block entities. This may mean that more costumes may impact performance. The block entities only exist while a block has a costume on, otherwise it isnt in the world.
 
 </details>
+
+# V1.4.1 BETA CURRENT
+
+Adds a new stone horns costume:
+![Stone Horns costume on a stone block and in hotbar](https://cdn.modrinth.com/data/cached_images/4d0b68a68555d8208c3bbf495923cb431dde14c9_0.webp)
+
+Known Bug: The item renders in your face when you hold it. This isn't exactly a bug. The item has no proper pov model for the item, meaning it is going to attempt to use the  default formatting (of which puts it in your face)
